@@ -1,3 +1,5 @@
-let x: number = 1;
+function Sum(a: number, b: number) {
+  return a + b;
+}
 
-console.log(x);
+console.log(Sum(11, 12));
