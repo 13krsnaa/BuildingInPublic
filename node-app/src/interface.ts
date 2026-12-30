@@ -72,11 +72,12 @@ console.log(
 
 function greet(user: User) {
   console.log(`Hello ${user.firstName}`);
+  console.log(`email : ${user.email ?? "Not provided"}`);
 }
 
 greet({
   firstName: "keshav",
   lastName: "saxena",
-  email: "thekeshavsaxena@gmail.com",
+
   age: 20,
 });
