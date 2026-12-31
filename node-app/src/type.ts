@@ -7,7 +7,17 @@
 //   age: number;
 // }
 
-type UserName = {
-  firstName: string;
-  lastName: string;
-};
+// yha User  , ki jagah par userName is liye use kia kyuki dusri file me user phle se declare tha
+//and we cant use it again until we export this function
+
+//  type UserName = {
+//   firstName: string;
+//   lastName: string;
+// };
+
+function greet(id: number | string) {
+  console.log(`hello ${id}`);
+}
+
+greet(1);
+greet("1");
