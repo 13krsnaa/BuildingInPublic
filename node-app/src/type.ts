@@ -15,9 +15,40 @@
 //   lastName: string;
 // };
 
-function greet(id: number | string) {
-  console.log(`hello ${id}`);
+//defining multiple types usin type
+
+// function greet(id: number | string) {
+//   console.log(`hello ${id}`);
+// }
+
+// greet(1);
+// greet("1");
+
+// type greetArg = number | string;
+// function greet(id: greetArg) {
+//   console.log(`hello ${id}`);
+// }
+
+// greet(1);
+// greet("1");
+
+//Intersection types :
+//yha multiple types ko combine krne ke liye ek type bnate hai
+
+type Employee = {
+  name: string;
+  startDate: Date;
+};
+
+type Manager = {
+  name: string;
+  organization: string;
+};
+
+type ManagementEmployee = Employee & Manager;
+
+function greet(employee: ManagementEmployee) {
+  console.log(`hello ${employee.name} form ${employee.organization}`);
 }
 
-greet(1);
-greet("1");
+greet({ name: "keshav", startDate: new Date(), organization: "SWE" });
