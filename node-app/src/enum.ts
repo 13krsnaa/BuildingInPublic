@@ -12,16 +12,17 @@
 //using enum to define the key points
 
 enum keyInput {
-  up,
-  down,
-  left,
-  right,
+  up = "up",
+  down = "down",
+  left = "left",
+  right = "right",
 }
 
 function doSomething(keyPressed: keyInput) {
   // do here
-  console.log(`key pressed is ${keyInput}`);
+  console.log(`key pressed is ${keyPressed}`);
 }
 
 doSomething(keyInput.right);
-doSomething(keyInput.down);
+console.log(keyInput.down);
+console.log(keyInput.down);
